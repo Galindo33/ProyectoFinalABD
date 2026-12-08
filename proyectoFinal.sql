@@ -2,7 +2,7 @@
 -- PostgreSQL database dump
 --
 
-\restrict EL55zmDoOKwSvd344do0v63jtMueBpL8THvITGXB5TOhup6mDQ6UT1vDpnwunDW
+\restrict TFb41qvZdpi7bhNH8qgZ2W3PaBXJ0haan9JUSzPXmxvpGnRYLjNKwgZxwkLmq5x
 
 -- Dumped from database version 18.6
 -- Dumped by pg_dump version 18.6
@@ -3132,8 +3132,26 @@ ALTER TABLE ONLY public.calidad_aire
 
 
 --
+-- Name: SCHEMA public; Type: ACL; Schema: -; Owner: pg_database_owner
+--
+
+GRANT USAGE ON SCHEMA public TO rol_lectura;
+GRANT USAGE ON SCHEMA public TO rol_carga;
+GRANT ALL ON SCHEMA public TO rol_admin;
+
+
+--
+-- Name: TABLE calidad_aire; Type: ACL; Schema: public; Owner: postgres
+--
+
+GRANT SELECT ON TABLE public.calidad_aire TO rol_lectura;
+GRANT SELECT,INSERT ON TABLE public.calidad_aire TO rol_carga;
+GRANT SELECT,INSERT,REFERENCES,DELETE,TRIGGER,TRUNCATE,UPDATE ON TABLE public.calidad_aire TO rol_admin;
+
+
+--
 -- PostgreSQL database dump complete
 --
 
-\unrestrict EL55zmDoOKwSvd344do0v63jtMueBpL8THvITGXB5TOhup6mDQ6UT1vDpnwunDW
+\unrestrict TFb41qvZdpi7bhNH8qgZ2W3PaBXJ0haan9JUSzPXmxvpGnRYLjNKwgZxwkLmq5x
 
